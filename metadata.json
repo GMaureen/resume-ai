@@ -1,0 +1,5 @@
+{
+  "name": "Smart Resume AI",
+  "description": "An intelligent career assistant that optimizes resumes, analyzes job descriptions for keyword matching, and generates tailored cover letters using Google Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
